@@ -95,9 +95,9 @@
   - type: StaminaDamageOnCollide
     damage: 40 # ~3 hits to stun
   - type: Sprite
-    sprite: _Battlefield14/Objects/Weapons/Guns/Projectiles/TGMC.rsi
+    sprite: _Battlefield14/Objects/Weapons/Guns/Projectiles/ballistic.rsi
     layers:
-    - state: autocannon
+    - state: antimateriel
 #  - type: ShipWeaponProjectile
   - type: TimedDespawn
     lifetime: 10
@@ -150,7 +150,7 @@
 - type: entity
   id: BF14Bullet127x108
   name: 12.7x108mm projectile
-  parent: BaseBullet
+  parent: BF14Bullet127x99
   categories: [ HideSpawnMenu ]
   components:
   - type: Projectile
@@ -162,22 +162,6 @@
         Piercing: 0.8
   - type: StaminaDamageOnCollide
     damage: 40 # ~3 hits to stun
-  - type: Sprite
-    sprite: _Battlefield14/Objects/Weapons/Guns/Projectiles/ballistic.rsi
-    layers:
-    - state: shell
-#  - type: ShipWeaponProjectile
-  - type: TimedDespawn
-    lifetime: 10
-  - type: PointLight
-    radius: 2.5
-    color: orange
-    energy: 0.4
-#  - type: RadarBlip
-#    scale: 1
-#    requireNoGrid: true
-#    shape: triangle
-#    radarColor: "#FF6600"
 
 #region 14.5x114mm
 - type: entity

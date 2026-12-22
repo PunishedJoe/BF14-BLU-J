@@ -54,7 +54,7 @@
     - BF14Cartridge127x99
   - type: CartridgeAmmo
     proto: BF14Bullet127x99
-    muzzleFlash: MuzzleFlashEffectBFLargeRifle
+    muzzleFlash: BF14MuzzleFlashEffectLargeRifle
   - type: Sprite
     sprite: Objects/Weapons/Guns/Ammunition/Casings/large_casing.rsi
     layers:
@@ -103,7 +103,7 @@
   - type: CartridgeAmmo
     deleteOnSpawn: true
     proto: BF14Bullet127x108
-    muzzleFlash: MuzzleFlashEffectBFLargeRifle
+    muzzleFlash: BF14MuzzleFlashEffectLargeRifle
   - type: Sprite
     sprite: _Battlefield14/Objects/Weapons/Guns/Ammunition/Casings/12.7x108.rsi
     layers:
