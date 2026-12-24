@@ -1,8 +1,8 @@
 #region Base
 
 - type: entity
-  parent: [ ClothingOuterHardsuitBase , BF14ClothingArmorPlateMedium , BF14BaseIntegratedOxygenSupply ]
-  id: BF14BaseClothingOuterVoidsuitCombat
+  parent: ClothingOuterHardsuitBase
+  id: BF14BaseClothingOuterVoidsuit
   abstract: true
   components:
   - type: Item
@@ -15,15 +15,15 @@
   - type: Armor
     modifiers:
       coefficients:
-        Blunt: 0.7
-        Slash: 0.5
-        Piercing: 0.5
-        Heat: 0.5
-        Shock: 0.5
+        Blunt: 0.8
+        Slash: 0.8
+        Piercing: 0.8
+        Heat: 0.65
+        Shock: 0.65
         Caustic: 0.5
-        Radiation: 0.3
+        Radiation: 0.5
   - type: StaminaResistance
-    coefficient: 0.7
+    coefficient: 0.8
   - type: ClothingSpeedModifier
     walkModifier: 0.9
     sprintModifier: 0.85
@@ -34,45 +34,36 @@
     tags:
     - Hardsuit
     - BF14FitsInVoidsuitKit
-  - type: Jetpack
-    moleUsage: 0.00085
   - type: FootstepModifier
     footstepSoundCollection:
       collection: BF14FootstepsVoidsuit
       params:
         variation: 0.07
+  - type: Insulated
+  - type: Fiber
+    fiberColor: fibers-black
+    fiberMaterial: fibers-insulative
+  - type: FingerprintMask
 
 - type: entity
-  parent: [ ClothingOuterHardsuitBase , BF14ClothingArmorPlateMedium ]
-  id: BF14BaseClothingOuterVoidsuitCombatHeavy
+  parent: [ BF14BaseClothingOuterVoidsuit , BF14ClothingArmorPlateMedium , BF14BaseIntegratedOxygenSupply ]
+  id: BF14BaseClothingOuterVoidsuitCombat
   abstract: true
   components:
-  - type: PressureProtection
-    highPressureMultiplier: 0.5
-    lowPressureMultiplier: 1000
   - type: Armor
     modifiers:
       coefficients:
-        Blunt: 0.3
-        Slash: 0.25
-        Piercing: 0.2
+        Blunt: 0.7
+        Slash: 0.5
+        Piercing: 0.5
         Heat: 0.5
         Shock: 0.5
         Caustic: 0.5
-        Radiation: 0.2
-  - type: ExplosionResistance
-    damageCoefficient: 0.3
-  - type: ClothingSpeedModifier
-    walkModifier: 0.7
-    sprintModifier: 0.7
+        Radiation: 0.3
   - type: StaminaResistance
     coefficient: 0.7
-  - type: HeldSpeedModifier
-  - type: ToggleableClothing
-    clothingPrototype: BF14ClothingHeadHelmetVoidsuitRUCombatHeavy
-  - type: Tag
-    tags:
-    - Hardsuit
+  - type: Jetpack
+    moleUsage: 0.00085
 
 #region US
 
@@ -120,10 +111,10 @@
     clothingPrototype: BF14ClothingHeadHelmetVoidsuitRUCombat
 
 - type: entity
-  parent: BF14BaseClothingOuterVoidsuitCombatHeavy
+  parent: BF14BaseClothingOuterVoidsuit
   id: BF14ClothingOuterVoidsuitRussianCombatHeavy
   name: Russian 'Slon' heavy combat voidsuit
-  description: Slon, meaning elephant, is essentially what you become wearing this thing, a big bad angry elephant; recommended with a light machinegun.
+  description: Slon, meaning elephant, is essentially what you become wearing this thing, a big bad angry elephant; recommended with a light machinegun. Unfortunately, all the extra armour plating has taken the place of the integrated jetpack and oxygen supply.
   components:
   - type: Sprite
     sprite: _Battlefield14/Clothing/OuterClothing/Voidsuits/russiancombatheavy.rsi
@@ -141,6 +132,8 @@
         Radiation: 0.2
   - type: ExplosionResistance
     damageCoefficient: 0.3
+  - type: StaminaResistance
+    coefficient: 0.7
   - type: ClothingSpeedModifier
     walkModifier: 0.7
     sprintModifier: 0.7
