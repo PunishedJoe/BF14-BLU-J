@@ -91,7 +91,7 @@
         Piercing: 100
         Structural: 25
       percentilePenetration:
-        Piercing: 0.2
+        Piercing: 0.1
   - type: StaminaDamageOnCollide
     damage: 40 # ~3 hits to stun
   - type: Sprite
@@ -114,7 +114,7 @@
 - type: entity
   id: BF14Bullet127x99APIT
   name: 12.7x99mm API-I projectile
-  parent: [BaseBulletIncendiary , BF14Bullet127x99]
+  parent: [BaseBulletIncendiary , BF14Bullet127x99 , BF14BaseTracerRed]
   categories: [ HideSpawnMenu ]
   components:
   - type: Projectile
@@ -125,8 +125,7 @@
         Heat: 15
       percentilePenetration:
         Piercing: 0.2
-        Structural: 0.2
-        Heat: 0.1
+        Structural: 0.1
 
 #region .408 CheyTac
 - type: entity
@@ -141,7 +140,7 @@
         Piercing: 100
         Structural: 25
       percentilePenetration:
-        Piercing: 0.2
+        Piercing: 0.1
   - type: StaminaDamageOnCollide
     damage: 35 # ~3 hits to stun
 
