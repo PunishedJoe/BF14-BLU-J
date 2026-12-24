@@ -36,6 +36,11 @@
     - BF14FitsInVoidsuitKit
   - type: Jetpack
     moleUsage: 0.00085
+  - type: FootstepModifier
+    footstepSoundCollection:
+      collection: BF14FootstepsVoidsuit
+      params:
+        variation: 0.07
 
 - type: entity
   parent: [ ClothingOuterHardsuitBase , BF14ClothingArmorPlateMedium ]
